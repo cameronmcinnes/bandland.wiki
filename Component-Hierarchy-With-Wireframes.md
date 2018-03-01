@@ -14,4 +14,3 @@
     * Session buttons container
 ## Artist Page
 * `ArtistShowContainer` + `ArtistShow`
-![img](./images/bandland_wireframe_artist_page.png/)
