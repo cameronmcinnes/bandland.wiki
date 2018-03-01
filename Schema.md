@@ -1,10 +1,10 @@
 ## Tables
-* Artists
+* Bands
   * `has_many albums`
   * `has_many tracks` through `albums`
   * `has_many followings`
   * `has_many followers` through `followings~
-* Users
+* Fans
   * `has_many downloaded_songs`
   * `has_many followings`
   * `has_many followed_artists` through `followings`
