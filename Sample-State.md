@@ -1,33 +1,39 @@
 ```javascript
 {
   entities: {
-    artists: {
+    bands: {
       1: {
         id: 1,
         name: "The Flaming Lips",
-        author_id: 11,
-        likes: 12,
+        follows: 12,
       },
       2: {
         id: 2,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        name: "Rad Lads",
+        follows: 16,
       }
     },
     albums: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "example.jp"
+      15: {
+        id: 15,
+        username: "Yoshimi Battles the Pink Robots",
+        cover_img_url: "example.jp",
+        artist_id: 1
       }
     },
     tracks: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        img_url: "example.jp"
+        title: "Do You Realize",
+        ord: 1,
+        album_id: 15
+      }
+    }
+    fans: {
+      27: {
+        id: 27,
+        username: "bandman",
+        img_url: "profile.jpg"
       }
     }
   },
