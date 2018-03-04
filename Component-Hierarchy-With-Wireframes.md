@@ -21,3 +21,6 @@
 
 ## Search 
 ![search](https://i.imgur.com/wubTE1k.png)
+
+## Download Modal
+![download modal](https://i.imgur.com/Hzb5CVI.png)
