@@ -12,6 +12,9 @@
     * Logo 
     * Search container
     * Session buttons container
-## Artist Page
+## Artist Show Page
 * `ArtistShowContainer` + `ArtistShow`
 ![artist page](https://i.imgur.com/nThetv5.png)
+
+## Album Show Page
+![album show](https://imgur.com/a/LW1ji)
