@@ -14,3 +14,4 @@
     * Session buttons container
 ## Artist Page
 * `ArtistShowContainer` + `ArtistShow`
+![artist page](https://i.imgur.com/nThetv5.png)
