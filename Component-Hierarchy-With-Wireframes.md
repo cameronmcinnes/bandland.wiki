@@ -18,3 +18,6 @@
 
 ## Album Show Page
 ![album show](https://i.imgur.com/oD4ImAm.png)
+
+## Search 
+![search](https://i.imgur.com/wubTE1k.png)
