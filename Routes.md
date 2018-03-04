@@ -1,7 +1,7 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/feed` - music feed, homepage
+* `/` - music feed, homepage
 * `/discover` - music discovery page
 * `/fans/:userId/collection` - user music collection profile
 * `/artists/artistId` - artist discography
@@ -11,7 +11,7 @@
 
 ## API Endpoints
 ### `Users`
-* `GET /api/users` - returns the user information for the User Search feature
+* `GET /api/usersd` - returns the user information for the User Search feature
 * `POST /api/users` - sign up
 ### `Albums`
 * `GET /api/albums` - returns relevant albums
@@ -19,5 +19,5 @@
 * `POST /api/albums` - create an album
 * `DELETE /api/albums/:id` - delete an album
 ### `Follows`
-* `GET /api/follows` - create a follow
+* `POST /api/follows` - create a follow
 * `DELETE /api/follows` - delete a follow 
