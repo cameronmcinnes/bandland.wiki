@@ -48,3 +48,4 @@
   * DB columns
     * tag_name
     * tagged_id
+* Separate Bands and Fans user functionality
