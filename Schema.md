@@ -2,6 +2,7 @@
 * Users
   * `username`
   * `email`
+  * `password_digest`
   * `session_token`
   * `location` 
   * `description`
