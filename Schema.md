@@ -1,4 +1,14 @@
 ## Tables
+* Users
+  * `username`
+  * `email`
+  * `session_token`
+  * `location` 
+  * `description`
+  * `own_site_url`
+  * paperclip
+    * `banner_img_url`
+    * `profile_img_url` 
 * Bands
   * DB columns
     * `name`
