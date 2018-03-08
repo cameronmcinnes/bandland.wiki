@@ -14,6 +14,7 @@
   * associations
     * `has_many collectings`
     * `has_many collected_albums` through `collectings`
+    * `has_many own_albums` 
 
 * Albums
   * DB columns
@@ -22,6 +23,7 @@
     * `price`
     * `description` (text)
     * `genre` (not needed if tagging's bonus)
+    * `artist_id`
   * associations
     * `belongs_to artist` (user)
     * `has_many tracks`
