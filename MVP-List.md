@@ -5,5 +5,5 @@
 * Song player
 * Search
 * Upload/download songs
-* Bonus: Purchase songs
-* Bonus: Follows
+* Bonus: Discover
+* Bonus: Search relevance algorithm
